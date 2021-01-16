@@ -1,4 +1,3 @@
-## SENDING MESSAGES:
 ### Send ID
 ```json
 {
@@ -8,6 +7,3 @@
   }
 }
 ```
-
-***
-## GETTING MESSAGES:
