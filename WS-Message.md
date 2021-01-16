@@ -1,4 +1,4 @@
-# SENDING MESSAGES:
+## SENDING MESSAGES:
 ### Send ID
 ```json
 {
@@ -10,4 +10,4 @@
 ```
 
 ***
-# GETTING MESSAGES:
+## GETTING MESSAGES:
