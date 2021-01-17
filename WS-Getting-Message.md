@@ -1,4 +1,4 @@
-### 
+### Client token
 ```json
 {
   "topic": "client_token",
