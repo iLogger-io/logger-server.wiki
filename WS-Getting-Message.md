@@ -7,3 +7,12 @@
   }
 }
 ``` 
+### Push log from client
+```json
+{
+  "topic": "client_log",
+  "payload": {
+    "data": "message text"
+  }
+}
+```
