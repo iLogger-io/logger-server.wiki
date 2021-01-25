@@ -7,6 +7,15 @@
   }
 }
 ``` 
+### Register client
+```json
+{
+  "topic": "register_client",
+  "payload": {
+    "clientid": "NUx9oC139rnCnLP2D+y85EpDW0PYZBQpORcZ0ZHdQk3aoM0LIM6AGVtJHGmtobmp"
+  }
+}
+```
 ### Push log from client
 ```json
 {
